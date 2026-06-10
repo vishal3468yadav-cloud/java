@@ -66,14 +66,29 @@
 //     }
 // }
 
+// import java.util.Scanner;
+// public class day2{
+//     public static void main(String[]args){
+//         Scanner sc = new Scanner(System.in);
+//         System.out.println("enter a first number");
+//         int a = sc.nextInt();
+//         System.out.println("enter s second number");
+//         int b = sc.nextInt();
+//         System.out.println("sum" + (a+b));
+//     }
+// }
+
 import java.util.Scanner;
 public class day2{
     public static void main(String[]args){
         Scanner sc = new Scanner(System.in);
-        System.out.println("enter a first number");
+        
+        System.out.println("enetr a first number");
         int a = sc.nextInt();
-        System.out.println("enter s second number");
+        System.out.println("enter a second number");
         int b = sc.nextInt();
-        System.out.println("sum" + (a+b));
+        int sum = a+b;
+        System.out.println("sum =" + sum);
+        sc.close();
     }
 }
